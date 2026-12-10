@@ -268,5 +268,11 @@
     "remark": "🇵🇱Польша (Обход #1 xHTTP)",
     "added": 1796923598,
     "source": "comment 488/1782"
+  },
+  {
+    "uri": "vless://ef7ef81a-d230-46c8-9b2c-fdf27e0103a9@mesh.lockwall.org:443?type=httpupgrade&security=tls&fp=safari&sni=mesh.lockwall.org&alpn=http/1.1#%F0%9F%87%AA%F0%9F%87%BA%D0%90%D0%B2%D1%82%D0%BE%20%7C%20%E2%9A%A1%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9",
+    "remark": "🇪🇺Авто | ⚡Оптимальный",
+    "added": 1796923838,
+    "source": "comment 486/1778"
   }
 ]
