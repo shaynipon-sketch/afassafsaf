@@ -244,5 +244,11 @@
     "remark": "🇪🇪 Эстония #2 · XHTTP",
     "added": 1796922638,
     "source": "comment 496/1797"
+  },
+  {
+    "uri": "vless://ef7ef81a-d230-46c8-9b2c-fdf27e0103a9@185.22.234.32:2087?type=xhttp&security=tls&fp=firefox&sni=requ.lockwall.org&path=/api/v1/stream&host=requ.lockwall.org&alpn=h2,http/1.1#%F0%9F%87%AA%F0%9F%87%AA%20%D0%AD%D1%81%D1%82%D0%BE%D0%BD%D0%B8%D1%8F%20%231%20%C2%B7%20XHTTP",
+    "remark": "🇪🇪 Эстония #1 · XHTTP",
+    "added": 1796922878,
+    "source": "comment 494/1794"
   }
 ]
